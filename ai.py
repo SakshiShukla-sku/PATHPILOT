@@ -12,7 +12,7 @@ import requests
 
 from data import QUOTES, ROLES, SKILLS
 
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
 
