@@ -209,7 +209,16 @@ hr { border-color: var(--border) !important; }
 .pp-steps span.on { background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #fff; }
 .pp-banner { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 14px 18px; border-radius: 16px; margin: 4px 0 14px;
     background: rgba(245,158,11,.13); border: 1px solid rgba(245,158,11,.45); color: var(--text); }
-[data-testid="stPills"] button, [data-testid="stPills"] [data-baseweb="button-group"] button { border-radius: 999px !important; }
+[data-testid="stPills"] button, [data-testid="stButtonGroup"] button {
+    border-radius: 999px !important; background: var(--surface) !important;
+    border: 1px solid var(--border) !important; }
+[data-testid="stPills"] button p, [data-testid="stButtonGroup"] button p { color: var(--text) !important; font-weight: 600; }
+[data-testid="stPills"] button:hover, [data-testid="stButtonGroup"] button:hover { border-color: var(--accent) !important; }
+[data-testid="stBaseButton-pillsActive"], button[kind="pillsActive"],
+[data-testid="stBaseButton-segmented_controlActive"], button[kind="segmented_controlActive"] {
+    background: linear-gradient(135deg, var(--accent), var(--accent2)) !important; border-color: transparent !important; }
+[data-testid="stBaseButton-pillsActive"] p, button[kind="pillsActive"] p,
+[data-testid="stBaseButton-segmented_controlActive"] p, button[kind="segmented_controlActive"] p { color: #fff !important; }
 
 @media (max-width: 760px) { .pp-hero { flex-direction: column; text-align: center; } .pp-hero .art { width: 220px; margin: 0; }
     .st-key-fab::before { display: none; } }
