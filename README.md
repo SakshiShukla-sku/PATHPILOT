@@ -1,5 +1,12 @@
 # 🧭 PathPilot — AI-powered career development platform
 
+## 🎥 Project Demo
+
+[![Watch PathPilot Demo](PATHPILOT DEMO VIDEO)](https://youtu.be/E1nOWob6S-s)
+
+
+
+
 Sign in, find your skill gaps with a survey + quiz, get an AI roadmap, track progress,
 build AI-suggested projects, get them reviewed by an AI tutor, and earn badges for streaks.
 
